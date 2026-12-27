@@ -45,7 +45,7 @@ Main packages: `protti`, `tidyverse`, `limma`, `pheatmap`, `clusterProfiler`, `o
 |---|---|
 | `ode_simulation.R` | Deterministic compartmental model of infectious disease transmission with susceptible, two latent, infectious and recovered classes, solved with `deSolve`. Parameters are defined at the top of the script. |
 | `ode_simulation.py` | The same type of model in Python 3 (`numpy`, `pylab`) using a simple time-stepping loop. |
-| `vaccine_age_model.py` | Age-structured tuberculosis transmission model with vaccination, using age-dependent parameters for nine age groups (`numpy`, `scipy`). **Written for Python 2** (print statements, `xrange`, `scipy.interpolate.spline`). It needs Python 2.7 with an old SciPy, or updating before it runs on Python 3. |
+| `vaccine_age_model.py` | Age-structured tuberculosis transmission model with vaccination, using age-dependent parameters for nine age groups. Runs on Python 3 (`numpy`, `scipy`, `matplotlib`) in about 20 seconds and produces notification-rate and cumulative-incidence plots by age. |
 
 ### visualisation/
 
@@ -58,7 +58,7 @@ Main packages: `protti`, `tidyverse`, `limma`, `pheatmap`, `clusterProfiler`, `o
 ## Requirements
 
 - R (4.0 or later) with the packages listed at the top of each script. Install CRAN packages with `install.packages()` and Bioconductor packages (for example `limma`, `clusterProfiler`, `org.Hs.eg.db`) with `BiocManager::install()`.
-- Python 3 with `numpy` and `matplotlib` (for `ode_simulation.py`).
+- Python 3 with `numpy`, `scipy` and `matplotlib` (for the scripts in `modelling/`).
 
 ## How to use
 
@@ -69,7 +69,7 @@ Main packages: `protti`, `tidyverse`, `limma`, `pheatmap`, `clusterProfiler`, `o
 
 ## Citation and licence
 
-If you use these scripts in your work, please cite the relevant publications listed on my [Google Scholar](https://scholar.google.com/citations?user=h5C5V9cAAAAJ&hl=en) profile or contact me. A licence has not been added yet.
+If you use these scripts in your work, please cite the relevant publications listed on my [Google Scholar](https://scholar.google.com/citations?user=h5C5V9cAAAAJ&hl=en) profile or contact me. This repository is released under the [MIT Licence](LICENSE).
 
 ## Contact
 
