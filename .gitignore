@@ -1,0 +1,26 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*_files/
+*.knit.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Data and results (keep data out of the repository)
+*.fasta
+*.fa
+*.vcf
+*.vcf.gz
+*.bam
+*.tsv
+*.csv
+*.xlsx
+*.RDS
+*.rds
+*.html
+*.pdf
+.DS_Store
